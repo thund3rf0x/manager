@@ -1,0 +1,29 @@
+# Credentials and sensitive data
+.credentials/
+.agent_context.json
+.metrics.json
+.webhook.json
+.tools.json
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+logs/
